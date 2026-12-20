@@ -1,0 +1,159 @@
+{
+ "snapshot": "2026-12-20",
+ "counts": {
+  "index_rows": 8672,
+  "repos": 6693,
+  "fork_rows": 0,
+  "distinct_files": 7404,
+  "copied_rows": 1849,
+  "largest_copy_family": 59,
+  "unparsed": 121,
+  "no_node_service": 385,
+  "files": 6898
+ },
+ "files": 6898,
+ "flags": {
+  "multi_node": 620,
+  "pinned_with_newer_patch": 1670,
+  "pinned_known_release": 4681,
+  "security_disabled": 4823,
+  "demo_config_disabled": 2005,
+  "single_node": 5938,
+  "memlock": 4257,
+  "heap_set": 5316,
+  "data_volume": 5417,
+  "custom_config_mount": 307,
+  "env_file": 183,
+  "open_and_no_security": 3519,
+  "needs_password": 1510,
+  "needs_password_but_none": 178,
+  "needs_password_but_none_floating": 153,
+  "with_dashboards": 2900,
+  "dash_tag_kind_mismatch": 48,
+  "dash_both_versioned": 1663,
+  "dash_version_mismatch": 24
+ },
+ "tag_kind": {
+  "pinned": 4903,
+  "latest": 1202,
+  "untagged": 59,
+  "major-only": 576,
+  "minor-only": 5,
+  "variable": 129,
+  "other": 24
+ },
+ "major": {
+  "1": 270,
+  "2": 4070,
+  "3": 1144
+ },
+ "top_minor": [
+  [
+   "2.11",
+   939
+  ],
+  [
+   "2.19",
+   858
+  ],
+  [
+   "2.17",
+   376
+  ],
+  [
+   "2.13",
+   303
+  ],
+  [
+   "2.15",
+   235
+  ],
+  [
+   "2.18",
+   203
+  ],
+  [
+   "2.12",
+   197
+  ],
+  [
+   "2.14",
+   162
+  ],
+  [
+   "3.10",
+   134
+  ],
+  [
+   "3.4",
+   125
+  ],
+  [
+   "3.6",
+   123
+  ],
+  [
+   "3.3",
+   110
+  ]
+ ],
+ "pinned_age_days": {
+  "n": 4681,
+  "median": 908,
+  "p25": 488.0,
+  "p75": 1161.0,
+  "older_than_2y": 3023
+ },
+ "http_port": {
+  "all-interfaces": 4843,
+  "none": 1464,
+  "localhost": 591
+ },
+ "password_kind": {
+  "absent": 4406,
+  "literal": 1159,
+  "variable": 651,
+  "variable-with-default": 678,
+  "empty": 4
+ },
+ "literal_passwords": {
+  "files": 1837,
+  "distinct": 936,
+  "top5_share": 477,
+  "top": [
+   [
+    "Qazwsxedc!@#123",
+    228
+   ],
+   [
+    "StrongPassword123!",
+    116
+   ],
+   [
+    "admin",
+    53
+   ],
+   [
+    "Developer@123",
+    45
+   ],
+   [
+    "adm-Password0",
+    35
+   ],
+   [
+    "Admin123!",
+    28
+   ],
+   [
+    "+_8r#wliY3Pv5-HMIf4qzXImYzZf-M=M",
+    22
+   ],
+   [
+    "Admin@123",
+    21
+   ]
+  ],
+  "short_or_default": 64
+ }
+}
